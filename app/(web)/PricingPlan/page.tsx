@@ -6,7 +6,7 @@ import FAQ from "../OurWork/FAQ";
 export default function OurServices() {
   return (
     <>
-      <Hero />
+      <Hero heading="Pricing Plan"/>
       <Strip />
       <PricingPlan />
 

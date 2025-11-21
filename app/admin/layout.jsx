@@ -1,6 +1,7 @@
 import AdminHeader from "../components/Admin/AdminHeader";
 import AdminSidebar from "../components/Admin/AdminSidebar";
 import "./admin.css";
+import "./ScriptAdmin";
 
 export default function AdminLayout({ children }) {
   return (

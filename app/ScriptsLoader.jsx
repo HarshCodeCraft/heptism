@@ -194,9 +194,9 @@ function initCustomScripts() {
   });
 }
 
-// const bootstrap = document.createElement("script");
-// bootstrap.src =
-//   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js";
-// bootstrap.defer = true;
+const bootstrap = document.createElement("script");
+bootstrap.src =
+  "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js";
+bootstrap.defer = true;
 
-// document.body.appendChild(bootstrap);
+document.body.appendChild(bootstrap);

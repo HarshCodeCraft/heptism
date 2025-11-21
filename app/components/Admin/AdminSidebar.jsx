@@ -31,7 +31,7 @@ const AdminSidebar = () => {
       <nav className="sidebar-nav">
         <ul className="nav flex-column">
           <li className="nav-item">
-            <a className="nav-link active" href="">
+            <a className="nav-link active" href="/admin">
               <i className="ri-dashboard-line"></i>
               <span> Dashboard</span>
             </a>
@@ -52,7 +52,7 @@ const AdminSidebar = () => {
 
             <ul className="collapse nav flex-column ms-4" id="webMangament">
               <li className="nav-item">
-                <a className="nav-link d-flex" href="">
+                <a className="nav-link d-flex" href="/admin/Services">
                   <i className="ri-service-line"></i>
                   <span> Services Mangement</span>
                 </a>
@@ -66,21 +66,21 @@ const AdminSidebar = () => {
               </li>
 
               <li className="nav-item">
-                <a className="nav-link d-flex" href="">
+                <a className="nav-link d-flex" href="/admin/PricingPlan">
                   <i className="ri-price-tag-3-line"></i>
                   <span> Pricing Plan</span>
                 </a>
               </li>
 
               <li className="nav-item">
-                <a className="nav-link d-flex" href="">
+                <a className="nav-link d-flex" href="/admin/Team">
                   <i className="ri-team-line"></i>
                   <span> Team Members</span>
                 </a>
               </li>
 
               <li className="nav-item">
-                <a className="nav-link d-flex" href="">
+                <a className="nav-link d-flex" href="/admin/Careers">
                   <i className="ri-user-search-line"></i>
                   <span> Careers</span>
                 </a>

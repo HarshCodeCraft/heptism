@@ -15,7 +15,7 @@ const Hero = ({ heading }: ChildProps) => {
         <div className="hero-inner">
           <div className="lead-top">Get your design done</div>
           <h1 id="hero-heading" className="hero-title">
-            {heading}x Faster
+            {heading}
           </h1>
           <div
             className="underline"

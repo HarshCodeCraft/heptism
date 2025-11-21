@@ -6,7 +6,7 @@ import RecentProject from "./RecentProject";
 export default function OurServices() {
   return (
     <>
-      <Hero />
+      <Hero heading="Our Work" />
       <Strip />
       <RecentProject />
 

@@ -11,7 +11,7 @@ import Trusted from "./Home/Trusted";
 export default function Page() {
   return (
     <>
-      <Hero heading="10" />
+      <Hero heading="10x Faster" />
       <Strip />
       <FeatureSection />
       <PricingPlan />
